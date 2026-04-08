@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Midnight Company | Premium Branding Agency</title>
+  <meta name="description" content="The Midnight Company crafts premium brand identities, websites, and visual experiences for startups and growing businesses." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-logo">The Midnight Company</div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <header class="site-header glass">
+    <div class="container nav-wrap">
+      <a href="#hero" class="logo">The Midnight Company</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">?</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-gradient"></div>
+      <div class="floating-shape shape-1"></div>
+      <div class="floating-shape shape-2"></div>
+      <div class="floating-shape shape-3"></div>
+
+      <div class="container hero-content reveal">
+        <p class="eyebrow">Premium Branding Agency</p>
+        <h1>We Don’t Just Design. We Build Brands.</h1>
+        <p class="hero-subtext">Crafting powerful identities that make businesses unforgettable.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">Get Started</a>
+          <a href="#portfolio" class="btn btn-secondary">View Portfolio</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid reveal">
+        <div>
+          <p class="section-kicker">Who We Are</p>
+          <h2>Creative Vision Meets Strategic Brand Thinking</h2>
+          <p>
+            The Midnight Company helps founders and ambitious businesses turn ideas into magnetic brands. We blend design, positioning, and storytelling to create identities that are memorable, premium, and built for growth.
+          </p>
+        </div>
+        <div class="stats-grid">
+          <article class="glass stat-card">
+            <h3>100+</h3>
+            <p>Designs Delivered</p>
+          </article>
+          <article class="glass stat-card">
+            <h3>50+</h3>
+            <p>Happy Clients</p>
+          </article>
+          <article class="glass stat-card">
+            <h3>4.9?</h3>
+            <p>Average Rating</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container reveal">
+        <p class="section-kicker">What We Offer</p>
+        <h2>Services Designed To Elevate Your Presence</h2>
+        <div class="services-grid">
+          <article class="glass service-card">
+            <div class="icon">?</div>
+            <h3>Logo Design</h3>
+            <p>Distinctive logo systems crafted for recognition across every touchpoint.</p>
+          </article>
+          <article class="glass service-card">
+            <div class="icon">?</div>
+            <h3>Brand Identity Kit</h3>
+            <p>Colors, typography, guidelines, and assets that build a cohesive brand universe.</p>
+          </article>
+          <article class="glass service-card">
+            <div class="icon">?</div>
+            <h3>Social Media Branding</h3>
+            <p>Conversion-ready social templates and visuals that maintain premium consistency.</p>
+          </article>
+          <article class="glass service-card">
+            <div class="icon">?</div>
+            <h3>Website Design</h3>
+            <p>High-impact websites with compelling storytelling and polished user journeys.</p>
+          </article>
+          <article class="glass service-card">
+            <div class="icon">?</div>
+            <h3>Packaging Design</h3>
+            <p>Luxury packaging concepts that make your product impossible to ignore.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio section" id="portfolio">
+      <div class="container reveal">
+        <p class="section-kicker">Selected Work</p>
+        <h2>Brand Stories Brought To Life</h2>
+        <div class="portfolio-filter">
+          <button class="active">All</button>
+          <button>Tech</button>
+          <button>Hospitality</button>
+          <button>Fashion</button>
+        </div>
+        <div class="portfolio-grid">
+          <article class="portfolio-item glass">
+            <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=900&q=80" alt="Tech startup brand identity mockup" />
+            <div class="portfolio-overlay">
+              <h3>NovaStack</h3>
+              <p>Tech Branding</p>
+            </div>
+          </article>
+          <article class="portfolio-item glass">
+            <img src="https://images.unsplash.com/photo-1494571180607-f17765ead771?auto=format&fit=crop&w=900&q=80" alt="Coffee brand packaging design" />
+            <div class="portfolio-overlay">
+              <h3>Brew Ritual</h3>
+              <p>Packaging & Identity</p>
+            </div>
+          </article>
+          <article class="portfolio-item glass">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80" alt="Fashion branding and signage" />
+            <div class="portfolio-overlay">
+              <h3>Lume Atelier</h3>
+              <p>Fashion Rebrand</p>
+            </div>
+          </article>
+          <article class="portfolio-item glass">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Restaurant branding touchpoints" />
+            <div class="portfolio-overlay">
+              <h3>Maison Ember</h3>
+              <p>Hospitality Branding</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing section" id="pricing">
+      <div class="container reveal">
+        <p class="section-kicker">Flexible Packages</p>
+        <h2>Pricing For Every Stage Of Growth</h2>
+        <div class="pricing-grid">
+          <article class="glass pricing-card">
+            <h3>Basic</h3>
+            <p class="price">?14,999</p>
+            <ul>
+              <li>Logo Design</li>
+              <li>2 Revisions</li>
+              <li>Color Palette</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary">Choose Basic</a>
+          </article>
+          <article class="glass pricing-card">
+            <h3>Standard</h3>
+            <p class="price">?29,999</p>
+            <ul>
+              <li>Logo + Brand Kit</li>
+              <li>Social Media Kit</li>
+              <li>5 Revisions</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary">Choose Standard</a>
+          </article>
+          <article class="glass pricing-card premium">
+            <span class="tag">Most Popular</span>
+            <h3>Premium</h3>
+            <p class="price">?54,999</p>
+            <ul>
+              <li>Full Branding Suite</li>
+              <li>Website Design</li>
+              <li>Priority Support</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Choose Premium</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials section" id="testimonials">
+      <div class="container reveal">
+        <p class="section-kicker">Client Voices</p>
+        <h2>Trusted By Ambitious Founders</h2>
+        <div class="testimonial-track" id="testimonialTrack">
+          <article class="glass testimonial-card">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Client Priya Shah" />
+            <h3>Priya Shah</h3>
+            <p class="rating">?????</p>
+            <p>"Our rebrand looked world-class. Leads and trust increased within weeks."</p>
+          </article>
+          <article class="glass testimonial-card">
+            <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Client Arjun Mehta" />
+            <h3>Arjun Mehta</h3>
+            <p class="rating">?????</p>
+            <p>"The Midnight Company gave us a clear identity that finally matched our vision."</p>
+          </article>
+          <article class="glass testimonial-card">
+            <img src="https://randomuser.me/api/portraits/women/24.jpg" alt="Client Sara Khan" />
+            <h3>Sara Khan</h3>
+            <p class="rating">?????</p>
+            <p>"The website and branding feel premium and futuristic. Clients noticed instantly."</p>
+          </article>
+          <article class="glass testimonial-card">
+            <img src="https://randomuser.me/api/portraits/men/82.jpg" alt="Client Rohan Verma" />
+            <h3>Rohan Verma</h3>
+            <p class="rating">?????</p>
+            <p>"Fast process, beautiful design, and strong strategic direction. Highly recommended."</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-grid reveal">
+        <div>
+          <p class="section-kicker">Let’s Build Your Brand</p>
+          <h2>Book A Branding Consultation</h2>
+          <p>Tell us about your business, and we’ll craft a custom roadmap to make your brand unforgettable.</p>
+          <div class="contact-links">
+            <a href="mailto:hello@themidnightcompany.com">hello@themidnightcompany.com</a>
+            <a href="https://wa.me/919999999999" target="_blank" rel="noopener">Chat on WhatsApp</a>
+            <a href="#">Instagram</a>
+            <a href="#">Behance</a>
+          </div>
+        </div>
+        <form class="glass contact-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your Name" required />
+          </label>
+          <label>
+            Phone
+            <input type="tel" name="phone" placeholder="+91 00000 00000" required />
+          </label>
+          <label>
+            Service
+            <select name="service" required>
+              <option value="">Select a Service</option>
+              <option>Logo Design</option>
+              <option>Brand Identity Kit</option>
+              <option>Social Media Branding</option>
+              <option>Website Design</option>
+              <option>Packaging Design</option>
+              <option>Full Branding + Website</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" placeholder="Tell us about your project"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Book Now</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <a href="#hero" class="logo">The Midnight Company</a>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p>© 2026 The Midnight Company. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
